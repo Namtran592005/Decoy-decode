@@ -57,6 +57,24 @@ low-pass. The M/N confusion is an OCR artifact; voting across scales recovers it
 | `test2/` | **HAVE NICEDAY** |
 | `test3/` | **DAVID CITY** |
 
+### test/ - HAPPY HUMAN
+
+| Original (decoy) | Analyzed for OCR | Decoded |
+|---|---|---|
+| <img src="test/decoy-font-message.png" width="240"> | <img src="test/ocr_input.png" width="240"> | <img src="test/ocr_result.png" width="240"> |
+
+### test2/ - HAVE NICEDAY
+
+| Original (decoy) | Analyzed for OCR | Decoded |
+|---|---|---|
+| <img src="test2/decoy-font-message.png" width="240"> | <img src="test2/ocr_input.png" width="240"> | <img src="test2/ocr_result.png" width="240"> |
+
+### test3/ - DAVID CITY
+
+| Original (decoy) | Analyzed for OCR | Decoded |
+|---|---|---|
+| <img src="test3/decoy-font-message.png" width="240"> | <img src="test3/ocr_input.png" width="240"> | <img src="test3/ocr_result.png" width="240"> |
+
 Each folder contains the original image, `ocr_input.png` (the analyzed image fed
 to OCR) and `ocr_result.png` (the decoded text rendered in the original layout).
 

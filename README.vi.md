@@ -57,6 +57,24 @@ thông thấp. Nhầm lẫn M/N là lỗi của OCR; bỏ phiếu qua nhiều m�
 | `test2/` | **HAVE NICEDAY** |
 | `test3/` | **DAVID CITY** |
 
+### test/ - HAPPY HUMAN
+
+| Ảnh gốc (decoy) | Ảnh phân tích cho OCR | Kết quả giải mã |
+|---|---|---|
+| <img src="test/decoy-font-message.png" width="240"> | <img src="test/ocr_input.png" width="240"> | <img src="test/ocr_result.png" width="240"> |
+
+### test2/ - HAVE NICEDAY
+
+| Ảnh gốc (decoy) | Ảnh phân tích cho OCR | Kết quả giải mã |
+|---|---|---|
+| <img src="test2/decoy-font-message.png" width="240"> | <img src="test2/ocr_input.png" width="240"> | <img src="test2/ocr_result.png" width="240"> |
+
+### test3/ - DAVID CITY
+
+| Ảnh gốc (decoy) | Ảnh phân tích cho OCR | Kết quả giải mã |
+|---|---|---|
+| <img src="test3/decoy-font-message.png" width="240"> | <img src="test3/ocr_input.png" width="240"> | <img src="test3/ocr_result.png" width="240"> |
+
 Mỗi thư mục gồm ảnh gốc, `ocr_input.png` (ảnh đã phân tích đưa vào OCR) và
 `ocr_result.png` (chữ đã giải mã render đúng layout gốc).
 
